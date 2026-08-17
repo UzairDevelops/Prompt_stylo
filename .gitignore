@@ -1,0 +1,34 @@
+# Article / manuscript build (not part of the released code)
+scripts/build_docx.py
+scripts/build_docx_revised.py
+Article.txt
+*.docx
+*.doc
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+*.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/

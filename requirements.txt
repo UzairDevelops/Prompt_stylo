@@ -1,0 +1,27 @@
+# --- core (required; the pipeline runs end-to-end with just these) ---
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+scikit-learn>=1.5
+statsmodels>=0.14
+nltk>=3.9
+matplotlib>=3.8
+seaborn>=0.13
+
+# --- canonical tooling (optional; auto-detected, fall back when absent) ---
+# spaCy = the POS tagger + dependency parser named in the paper (§3.3).
+# Install it AND a model to switch the pipeline onto the canonical backend:
+#     pip install spacy
+#     python -m spacy download en_core_web_trf      # article spec (large)
+#     # or a lighter model: en_core_web_lg / en_core_web_sm
+# spacy>=3.7
+
+# MAT (Multi-Dimensional Analysis Tagger, Nini 2019) for canonical Biber
+# dimensions: a separate Java application, not a pip package. Requires a JDK.
+# See README 'Reproducing with MAT' and src/mat_adapter.py.
+
+# BNC / COCA / BAWE human reference corpora: licensed, not installable via pip.
+# Obtain locally and set paths in config.REFERENCE_PATHS.
+
+# --- optional: regenerate the corpus via API instead of the embedded corpus ---
+# anthropic>=0.40

@@ -1,0 +1,309 @@
+{
+  "model_under_study": "claude-opus-4-8",
+  "backends": {
+    "pos_parser": "NLTK (fallback)",
+    "spacy_available": false,
+    "spacy_model": null,
+    "biber_dimensions": "MDA-lite (fallback)",
+    "java_available": true,
+    "mat_results_dir": null,
+    "reference_source": "brown",
+    "biber_dimensions_used": "mda-lite"
+  },
+  "decoding": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "target_words": 150,
+    "reasoning_mode": "disabled"
+  },
+  "corpus": {
+    "n_llm_texts": 144,
+    "n_human_texts": 144,
+    "n_topics": 3,
+    "n_prompts": 16,
+    "n_seeds": 3,
+    "llm_total_words": 14143,
+    "llm_mean_words": 98.2,
+    "human_mean_words": 99.7,
+    "n_features": 179
+  },
+  "rq1": {
+    "n_features_sig_mixed_fdr05": 98,
+    "pct_features_sig_mixed_fdr05": 54.7,
+    "manova": {
+      "features_used": [
+        "n_words",
+        "b_noun",
+        "b_past",
+        "b_present",
+        "b_first_person",
+        "mean_sent_len",
+        "b_attr_adj",
+        "b_third_person",
+        "b_adverb",
+        "b_prep",
+        "comma_rate",
+        "sent_len_sd"
+      ],
+      "pillai_trace": 4.709416046897197,
+      "F": 5.51218080637005,
+      "num_df": 180.0,
+      "den_df": 1536.0,
+      "p_value": 3.0460497656972603e-80
+    },
+    "lda_cv_accuracy": 0.5899,
+    "top10_sensitive": [
+      {
+        "feature": "n_words",
+        "F_prompt": 296.76084775520377,
+        "p_fdr": 2.3518369331678082e-89
+      },
+      {
+        "feature": "compression_ratio",
+        "F_prompt": 103.36970341000105,
+        "p_fdr": 6.682511712814343e-62
+      },
+      {
+        "feature": "b_first_person",
+        "F_prompt": 76.43892405386636,
+        "p_fdr": 1.6881875917839256e-54
+      },
+      {
+        "feature": "mean_word_len",
+        "F_prompt": 66.49538852861772,
+        "p_fdr": 2.6509429197362653e-51
+      },
+      {
+        "feature": "b_word_len",
+        "F_prompt": 66.49538852861772,
+        "p_fdr": 2.6509429197362653e-51
+      },
+      {
+        "feature": "fw_you",
+        "F_prompt": 46.80287179116198,
+        "p_fdr": 4.748934855092406e-43
+      },
+      {
+        "feature": "fw_i",
+        "F_prompt": 45.63107465078876,
+        "p_fdr": 1.5617167280056244e-42
+      },
+      {
+        "feature": "b_second_person",
+        "F_prompt": 31.4481449405973,
+        "p_fdr": 2.422651177471817e-34
+      },
+      {
+        "feature": "b_contraction",
+        "F_prompt": 29.91622028700529,
+        "p_fdr": 2.4490126449035425e-33
+      },
+      {
+        "feature": "pos_pron",
+        "F_prompt": 27.063958045563588,
+        "p_fdr": 2.6403217060805685e-31
+      }
+    ],
+    "bottom10_invariant": [
+      {
+        "feature": "fw_two",
+        "F_prompt": 0.7945268765226512,
+        "p_fdr": 0.7178805675156995
+      },
+      {
+        "feature": "fw_would",
+        "F_prompt": 0.6971103233463488,
+        "p_fdr": 0.8196620510281847
+      },
+      {
+        "feature": "fw_his",
+        "F_prompt": 0.6887125990185761,
+        "p_fdr": 0.8196620510281847
+      },
+      {
+        "feature": "b_amplifier",
+        "F_prompt": 0.6883106290582566,
+        "p_fdr": 0.8196620510281847
+      },
+      {
+        "feature": "fw_he",
+        "F_prompt": 0.513967735936806,
+        "p_fdr": 0.9559536139732445
+      },
+      {
+        "feature": "fw_years",
+        "F_prompt": 0.0,
+        "p_fdr": 1.0
+      },
+      {
+        "feature": "dash_rate",
+        "F_prompt": 0.0,
+        "p_fdr": 1.0
+      },
+      {
+        "feature": "paren_rate",
+        "F_prompt": 0.0,
+        "p_fdr": 1.0
+      },
+      {
+        "feature": "fw_men",
+        "F_prompt": 0.0,
+        "p_fdr": 1.0
+      },
+      {
+        "feature": "fw_mr",
+        "F_prompt": 0.0,
+        "p_fdr": 1.0
+      }
+    ],
+    "dimension_by_group": {
+      "audience": {
+        "D1": -2.205,
+        "D2": -1.37,
+        "D3": 0.685,
+        "D4": 0.117,
+        "D5": 0.443,
+        "D6": 0.15
+      },
+      "baseline": {
+        "D1": -1.172,
+        "D2": 0.778,
+        "D3": -0.14,
+        "D4": -0.489,
+        "D5": -0.538,
+        "D6": -0.697
+      },
+      "density": {
+        "D1": -3.571,
+        "D2": 0.745,
+        "D3": -0.26,
+        "D4": -0.931,
+        "D5": -0.636,
+        "D6": -0.602
+      },
+      "formality": {
+        "D1": 1.922,
+        "D2": -0.395,
+        "D3": -0.407,
+        "D4": 0.135,
+        "D5": 0.8,
+        "D6": 0.166
+      },
+      "involvement": {
+        "D1": 6.802,
+        "D2": 0.965,
+        "D3": -0.879,
+        "D4": 0.5,
+        "D5": 0.062,
+        "D6": -0.291
+      },
+      "persona": {
+        "D1": -2.557,
+        "D2": -0.204,
+        "D3": 0.908,
+        "D4": 0.342,
+        "D5": -0.49,
+        "D6": 0.809
+      }
+    }
+  },
+  "rq2": {
+    "n_degenerate_dropped": 5,
+    "degenerate_features": [
+      "fw_years",
+      "fw_mr",
+      "fw_men",
+      "dash_rate",
+      "paren_rate"
+    ],
+    "human_mean_words": 99.7,
+    "n_invariant_features": 40,
+    "invariant_clf_accuracy": 0.8919,
+    "invariant_clf_ci95": [
+      0.8401,
+      0.9437
+    ],
+    "full_clf_accuracy": 0.9651,
+    "full_clf_ci95": [
+      0.9448,
+      0.9855
+    ],
+    "top_markers": [
+      {
+        "feature": "fw_he",
+        "llm_mean": 0.0039,
+        "human_mean": 0.016
+      },
+      {
+        "feature": "fw_his",
+        "llm_mean": 0.002,
+        "human_mean": 0.0091
+      },
+      {
+        "feature": "fw_other",
+        "llm_mean": 0.0003,
+        "human_mean": 0.0014
+      },
+      {
+        "feature": "fw_was",
+        "llm_mean": 0.0043,
+        "human_mean": 0.0117
+      },
+      {
+        "feature": "fw_has",
+        "llm_mean": 0.0007,
+        "human_mean": 0.003
+      },
+      {
+        "feature": "fw_him",
+        "llm_mean": 0.0002,
+        "human_mean": 0.0037
+      },
+      {
+        "feature": "fw_were",
+        "llm_mean": 0.0005,
+        "human_mean": 0.0033
+      },
+      {
+        "feature": "fw_not",
+        "llm_mean": 0.0028,
+        "human_mean": 0.0052
+      },
+      {
+        "feature": "fw_would",
+        "llm_mean": 0.0009,
+        "human_mean": 0.0027
+      },
+      {
+        "feature": "fw_man",
+        "llm_mean": 0.0005,
+        "human_mean": 0.0026
+      },
+      {
+        "feature": "fw_new",
+        "llm_mean": 0.0001,
+        "human_mean": 0.0023
+      },
+      {
+        "feature": "fw_our",
+        "llm_mean": 0.0001,
+        "human_mean": 0.0012
+      },
+      {
+        "feature": "fw_no",
+        "llm_mean": 0.0017,
+        "human_mean": 0.0025
+      },
+      {
+        "feature": "fw_because",
+        "llm_mean": 0.0028,
+        "human_mean": 0.0005
+      },
+      {
+        "feature": "fw_an",
+        "llm_mean": 0.0035,
+        "human_mean": 0.003
+      }
+    ]
+  }
+}
